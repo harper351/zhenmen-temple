@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鄭成功的乘願歸來 - 台南鎮門宮</title>
+    <!-- 載入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 設定 Inter 字體和基本樣式 -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f7f7f0; /* 淺米白色背景 */
+            color: #333;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- 頂部導覽列/標題 -->
+    <header class="bg-red-700 shadow-xl sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between items-center">
+            <h1 class="text-3xl font-bold text-white tracking-wider">
+                鄭成功的乘願歸來
+            </h1>
+            <nav class="mt-2 sm:mt-0">
+                <a href="#intro" class="text-white hover:text-yellow-300 px-3 py-2 rounded-md text-sm font-medium transition duration-300">鎮門宮簡介</a>
+                <a href="#koxinga" class="text-white hover:text-yellow-300 px-3 py-2 rounded-md text-sm font-medium transition duration-300">歷史淵源</a>
+                <a href="#features" class="text-white hover:text-yellow-300 px-3 py-2 rounded-md text-sm font-medium transition duration-300">特色門神</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主內容區塊 -->
+    <main class="flex-grow">
+        <!-- 英雄區塊 (Hero Section) - 鎮門宮意象 -->
+        <div class="relative bg-gray-900 overflow-hidden">
+            <div class="max-w-7xl mx-auto">
+                <div class="relative z-10 pb-8 bg-gray-900 sm:pb-16 md:pb-20 lg:max-w-2xl lg:w-full lg:pb-28 xl:pb-32">
+                    <div class="mt-10 mx-auto max-w-7xl px-4 sm:mt-12 sm:px-6 md:mt-16 lg:mt-20 lg:px-8 xl:mt-28">
+                        <div class="sm:text-center lg:text-left">
+                            <h2 class="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl">
+                                守護鹿耳門
+                                <span class="block text-yellow-400 xl:inline">代天巡狩第一站</span>
+                            </h2>
+                            <p class="mt-3 text-base text-gray-300 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                                鎮門宮，俗稱鹿耳門媽祖廟，是當年鄭成功登陸台灣的門戶。它承載著數百年來的信仰與歷史，見證了台灣歷史的開端。
+                            </p>
+                            <div class="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start">
+                                <div class="rounded-md shadow">
+                                    <a href="#koxinga" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-red-600 hover:bg-red-700 md:py-4 md:text-lg md:px-10 transition duration-300">
+                                        深入了解鄭成功事蹟
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
+                <!-- 廟宇圖片 Placeholder -->
+                <img class="h-56 w-full object-cover sm:h-72 md:h-96 lg:w-full lg:h-full opacity-70"
+                     src="https://placehold.co/800x600/b91c1c/ffffff?text=台南鎮門宮+Zhenmen+Gong"
+                     onerror="this.onerror=null;this.src='https://placehold.co/800x600/b91c1c/ffffff?text=鎮門宮主殿意象'"
+                     alt="">
+            </div>
+        </div>
+
+        <!-- 鎮門宮簡介 -->
+        <section id="intro" class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:text-center">
+                    <h3 class="text-base text-red-600 font-semibold tracking-wide uppercase">歷史的起點</h3>
+                    <h2 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                        鹿耳門溪口 鎮守海疆
+                    </h2>
+                    <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                        鎮門宮位於台南市安南區鹿耳門溪口北汕尾，是台灣歷史上一個極為關鍵的地理位置。
+                    </p>
+                </div>
+
+                <div class="mt-10">
+                    <div class="space-y-10 md:space-y-0 md:grid md:grid-cols-3 md:gap-x-8 md:gap-y-10">
+                        <!-- Feature 1 -->
+                        <div class="relative">
+                            <dt>
+                                <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-red-600 text-white">
+                                    <!-- Icon: Mountain -->
+                                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10v11l6-2 6 2 6-2V7l-6 2-6-2-6 2z" />
+                                    </svg>
+                                </div>
+                                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">地理要津</p>
+                            </dt>
+                            <dd class="mt-2 ml-16 text-base text-gray-500">
+                                鎮門宮地處鹿耳門溪入海口，為古時台江內海航運的門戶，自古即是兵家必爭之地，也是貿易的集散地。
+                            </dd>
+                        </div>
+                        <!-- Feature 2 -->
+                        <div class="relative">
+                            <dt>
+                                <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-red-600 text-white">
+                                    <!-- Icon: Scroll -->
+                                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 4v12l-4-2-4 2V4M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                    </svg>
+                                </div>
+                                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">文史信仰</p>
+                            </dt>
+                            <dd class="mt-2 ml-16 text-base text-gray-500">
+                                主祀延平郡王鄭成功，並配祀媽祖等神祇，是融合了民間信仰與歷史人物崇拜的獨特宮廟。
+                            </dd>
+                        </div>
+                        <!-- Feature 3 -->
+                        <div class="relative">
+                            <dt>
+                                <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-red-600 text-white">
+                                    <!-- Icon: Star -->
+                                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.503 4.622h4.86c.969 0 1.371 1.24.588 1.81l-3.924 2.852 1.503 4.622c.3.921-.755 1.688-1.543 1.11L12 16.208l-3.924 2.852c-.788.57-1.843-.189-1.543-1.11l1.503-4.622L3.686 9.359c-.783-.57-.38-1.81.588-1.81h4.86l1.503-4.622z" />
+                                    </svg>
+                                </div>
+                                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">獨特門神</p>
+                            </dt>
+                            <dd class="mt-2 ml-16 text-base text-gray-500">
+                                廟宇的門神並非傳統的秦叔寶、尉遲恭，而是彩繪兩位洋人圖像，據信是紀念或諷刺被鄭成功擊敗的荷蘭人。
+                            </dd>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 歷史淵源 - 鄭成功主題 -->
+        <section id="koxinga" class="py-16 bg-red-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="lg:order-2">
+                        <img class="w-full h-auto object-cover rounded-xl shadow-2xl border-4 border-red-700"
+                             src="https://placehold.co/600x400/841212/ffffff?text=Koxinga+鄭成功像"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/841212/ffffff?text=延平郡王+鄭成功'"
+                             alt="">
+                    </div>
+                    <div class="lg:order-1">
+                        <h3 class="text-base text-red-600 font-semibold tracking-wide uppercase">民族英雄</h3>
+                        <h2 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                            乘願歸來：延平郡王鄭成功
+                        </h2>
+                        <p class="mt-4 text-xl text-gray-700">
+                            鄭成功在歷史上扮演了驅逐荷蘭人、開創台灣漢人政權的關鍵角色。鎮門宮的建立與其登陸鹿耳門、創建台灣基業的願景緊密相連。
+                        </p>
+                        <ul class="mt-6 space-y-4 text-gray-600">
+                            <li class="flex items-start">
+                                <span class="flex-shrink-0 text-red-600 mr-2 font-bold">✓</span>
+                                <p>1661年，鄭成功率軍從鹿耳門水道登陸，開啟收復台灣的序幕。</p>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="flex-shrink-0 text-red-600 mr-2 font-bold">✓</span>
+                                <p>鎮門宮主祀延平郡王，寄託了後人對其開山闢土、守護台灣的敬仰。</p>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="flex-shrink-0 text-red-600 mr-2 font-bold">✓</span>
+                                <p>「乘願歸來」象徵著鄭成功堅定不移的理想，世代傳承於這片土地上。</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 特色門神 -->
+        <section id="features" class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:text-center">
+                    <h3 class="text-base text-red-600 font-semibold tracking-wide uppercase">宮廟亮點</h3>
+                    <h2 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                        全國唯一 西方門神
+                    </h2>
+                    <p class="mt-4 max-w-3xl text-xl text-gray-500 lg:mx-auto">
+                        走進鎮門宮，您會發現兩扇大門上的門神彩繪，與所有傳統廟宇截然不同。
+                    </p>
+                </div>
+
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                    <!-- 左門神 -->
+                    <div class="p-6 bg-yellow-50 rounded-lg shadow-xl flex flex-col transition duration-300 hover:shadow-2xl">
+                        <div class="flex-shrink-0 mb-4">
+                            <img class="h-64 w-full object-cover rounded-md shadow-lg"
+                                 src="https://placehold.co/400x300/eab308/333333?text=西方門神(左)"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/400x300/eab308/333333?text=戴帽子的洋人門神'"
+                                 alt="">
+                        </div>
+                        <h4 class="text-2xl font-semibold text-gray-900 mb-2">持劍洋將</h4>
+                        <p class="text-gray-600 flex-grow">
+                            左門神彩繪一位穿著西方軍服、戴著帽子的洋人形象，手持長劍，姿態莊嚴。傳說這是為了震懾當年被俘的荷蘭士兵，或作為戰勝的紀念。
+                        </p>
+                    </div>
+
+                    <!-- 右門神 -->
+                    <div class="p-6 bg-yellow-50 rounded-lg shadow-xl flex flex-col transition duration-300 hover:shadow-2xl">
+                        <div class="flex-shrink-0 mb-4">
+                            <img class="h-64 w-full object-cover rounded-md shadow-lg"
+                                 src="https://placehold.co/400x300/eab308/333333?text=西方門神(右)"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/400x300/eab308/333333?text=穿盔甲的洋人門神'"
+                                 alt="">
+                        </div>
+                        <h4 class="text-2xl font-semibold text-gray-900 mb-2">持盾洋將</h4>
+                        <p class="text-gray-600 flex-grow">
+                            右門神則彩繪另一位身著盔甲、手持盾牌的洋人。這對獨一無二的門神，是鎮門宮最吸引人的特色，也是台灣多元歷史的寫照。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 參拜資訊 -->
+        <section id="info" class="py-16 bg-red-700 text-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl text-yellow-300">
+                    參拜與聯繫資訊
+                </h2>
+                <div class="mt-6 text-lg space-y-3">
+                    <p>
+                        <span class="font-bold">地址：</span>台南市安南區鹿耳門溪口北汕尾 (近出海口)
+                    </p>
+                    <p>
+                        <span class="font-bold">開放時間 (參考)：</span>每日 08:00 - 18:00 (實際請依現場公告為主)
+                    </p>
+                    <p>
+                        <span class="font-bold">重要提醒：</span>由於地處偏遠，建議開車或搭乘計程車前往，並注意海邊風大。
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2024 鄭成功的乘願歸來 - 台南鎮門宮介紹網頁 (模擬設計)</p>
+            <p class="mt-1 text-gray-400">本網站為網頁設計示範，內容基於公開文獻整理，實際資訊請以鎮門宮官方公告為準。</p>
+        </div>
+    </footer>
+
+</body>
+</html>
